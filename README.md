@@ -49,6 +49,3 @@ python henshin_fsm.py run ../fsm_idm/test-models/exemple_6etats.fsm out.fsm
 python henshin_fsm.py check ../fsm_idm/test-models/exemple_6etats.fsm
 ```
 
-## Authors
-
-Project by: _to be completed_
