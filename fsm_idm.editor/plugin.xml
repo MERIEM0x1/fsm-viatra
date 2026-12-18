@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.0"?>
+
+<!--
+-->
+
+<plugin>
+
+   <extension point="org.eclipse.ui.newWizards">
+      <!-- @generated FiniteStateMachine -->
+      <category
+            id="org.eclipse.emf.ecore.Wizard.category.ID"
+            name="%_UI_Wizard_category"/>
+      <wizard
+            id="FSMPackage.presentation.FSMPackageModelWizardID"
+            name="%_UI_FSMPackageModelWizard_label"
+            class="FSMPackage.presentation.FSMPackageModelWizard"
+            category="org.eclipse.emf.ecore.Wizard.category.ID"
+            icon="icons/full/obj16/FSMPackageModelFile.gif">
+         <description>%_UI_FSMPackageModelWizard_description</description>
+         <selection class="org.eclipse.core.resources.IResource"/>
+      </wizard>
+   </extension>
+
+   <extension point="org.eclipse.ui.editors">
+      <!-- @generated FiniteStateMachine -->
+      <editor
+            id="FSMPackage.presentation.FSMPackageEditorID"
+            name="%_UI_FSMPackageEditor_label"
+            icon="icons/full/obj16/FSMPackageModelFile.gif"
+            extensions="fsm"
+            class="FSMPackage.presentation.FSMPackageEditor"
+            contributorClass="FSMPackage.presentation.FSMPackageActionBarContributor">
+      </editor>
+   </extension>
+
+</plugin>

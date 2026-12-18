@@ -1,0 +1,111 @@
+package fsm.viatra.queries
+
+import "http://www.example.org/fsm"
+
+// =====================================================================
+//  Validation de l'automate avec VIATRA (equivalent des invariants OCL)
+//  Chaque pattern PUBLIC = une violation : s'il a des matchs, le modele
+//  est invalide. Les patterns "private" sont des aides internes.
+// =====================================================================
+
+// ---------- aides ----------
+
+private pattern initialState(a : Automaton, s : State) {
+	Automaton.states(a, s);
+	State.isInitial(s, true);
+}
+
+private pattern finalState(a : Automaton, s : State) {
+	Automaton.states(a, s);
+	State.isFinal(s, true);
+}
+
+// arc s1 -> s2 (une transition sortante de s1 qui cible s2)
+private pattern edge(s1 : State, s2 : State) {
+	State.outgoingTransitions(s1, t);
+	Transition.targetState(t, s2);
+}
+
+private pattern reachableFromInitial(a : Automaton, s : State) {
+	find initialState(a, i);
+	find edge+(i, s);           // fermeture transitive
+}
+
+private pattern outgoing(s : State, t : Transition) {
+	State.outgoingTransitions(s, t);
+}
+
+// ---------- violations ----------
+
+// OCL SingleInitialState : aucun etat initial
+pattern noInitialState(a : Automaton) {
+	Automaton(a);
+	neg find initialState(a, _);
+}
+
+// OCL SingleInitialState : plusieurs etats initiaux
+pattern multipleInitialStates(a : Automaton, n : java Integer) {
+	Automaton(a);
+	n == count find initialState(a, _);
+	check(n > 1);
+}
+
+// OCL AtLeastOneFinalState
+pattern noFinalState(a : Automaton) {
+	Automaton(a);
+	neg find finalState(a, _);
+}
+
+// OCL UniqueStateNames
+pattern duplicateStateName(a : Automaton, s1 : State, s2 : State, name : java String) {
+	Automaton.states(a, s1);
+	Automaton.states(a, s2);
+	s1 != s2;
+	State.name(s1, name);
+	State.name(s2, name);
+}
+
+// OCL UniqueTransitionNames
+pattern duplicateTransitionName(a : Automaton, t1 : Transition, t2 : Transition, name : java String) {
+	Automaton.transitions(a, t1);
+	Automaton.transitions(a, t2);
+	t1 != t2;
+	Transition.name(t1, name);
+	Transition.name(t2, name);
+}
+
+// OCL AllStatesReachable
+pattern unreachableState(a : Automaton, s : State) {
+	Automaton.states(a, s);
+	State.isInitial(s, false);
+	neg find reachableFromInitial(a, s);
+}
+
+// OCL DeterministicTransitions : deux transitions sortantes avec la meme garde
+pattern nonDeterministicState(s : State, t1 : Transition, t2 : Transition) {
+	State.outgoingTransitions(s, t1);
+	State.outgoingTransitions(s, t2);
+	t1 != t2;
+	Transition.garde(t1, g);
+	Transition.garde(t2, g);
+}
+
+// OCL CompleteTransitions : un etat doit avoir exactement 2 transitions sortantes
+pattern incompleteState(s : State, n : java Integer) {
+	State(s);
+	n == count find outgoing(s, _);
+	check(n != 2);
+}
+
+// INFO (pas une erreur, pas en OCL) : etat "puits" non final, depuis lequel
+// aucun etat final n'est accessible. Normal dans un automate complet.
+pattern trapState(a : Automaton, s : State) {
+	Automaton.states(a, s);
+	State.isFinal(s, false);
+	neg find canReachFinal(a, s);
+}
+
+private pattern canReachFinal(a : Automaton, s : State) {
+	find finalState(a, f);
+	find edge+(s, f);
+}

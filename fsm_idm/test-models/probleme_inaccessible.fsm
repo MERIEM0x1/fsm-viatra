@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fsm:Automaton xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fsm="http://www.example.org/fsm" xsi:schemaLocation="http://www.example.org/fsm ../FiniteStateMachine.ecore" name="ProblemeInaccessible">
+  <states name="S0" isInitial="true" outgoingTransitions="//@transitions.0 //@transitions.1"/>
+  <states name="S1" outgoingTransitions="//@transitions.2 //@transitions.3"/>
+  <states name="S2" isFinal="true" outgoingTransitions="//@transitions.4 //@transitions.5"/>
+  <states name="S3" isFinal="true" outgoingTransitions="//@transitions.6 //@transitions.7"/>
+  <states name="X" outgoingTransitions="//@transitions.8 //@transitions.9"/>
+  <states name="Y" isFinal="true" outgoingTransitions="//@transitions.10 //@transitions.11"/>
+  <transitions name="s0_0" garde="false" sourceState="//@states.0" targetState="//@states.1"/>
+  <transitions name="s0_1" garde="true" sourceState="//@states.0" targetState="//@states.2"/>
+  <transitions name="s1_0" garde="false" sourceState="//@states.1" targetState="//@states.0"/>
+  <transitions name="s1_1" garde="true" sourceState="//@states.1" targetState="//@states.3"/>
+  <transitions name="s2_0" garde="false" sourceState="//@states.2" targetState="//@states.2"/>
+  <transitions name="s2_1" garde="true" sourceState="//@states.2" targetState="//@states.2"/>
+  <transitions name="s3_0" garde="false" sourceState="//@states.3" targetState="//@states.3"/>
+  <transitions name="s3_1" garde="true" sourceState="//@states.3" targetState="//@states.3"/>
+  <transitions name="x_0" garde="false" sourceState="//@states.4" targetState="//@states.2"/>
+  <transitions name="x_1" garde="true" sourceState="//@states.4" targetState="//@states.4"/>
+  <transitions name="y_0" garde="false" sourceState="//@states.5" targetState="//@states.5"/>
+  <transitions name="y_1" garde="true" sourceState="//@states.5" targetState="//@states.0"/>
+</fsm:Automaton>

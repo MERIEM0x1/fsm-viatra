@@ -1,0 +1,119 @@
+package fsm.viatra.queries
+
+import "http://www.example.org/fsm"
+
+// =====================================================================
+//  Preconditions des regles de la minimisation (algorithme de Moore)
+//  Meme demarche que minimize.henshin : une marque (Tag) par paire d'etats,
+//  marquee "distinguished" quand les deux etats sont distinguables,
+//  puis fusion des paires restees non marquees.
+//  Chaque pattern public = la partie gauche (LHS) d'une regle VIATRA,
+//  l'action Java est dans fsm.viatra.transformation.FsmMinimizer.
+// =====================================================================
+
+// ---------- aides ----------
+
+private pattern tagFor(a : Automaton, t : Tag, s1 : State, s2 : State) {
+	Automaton.tags(a, t);
+	Tag.firstState(t, s1);
+	Tag.secondState(t, s2);
+}
+
+// successeur de s par la garde g
+private pattern successor(s : State, g, p : State) {
+	State.outgoingTransitions(s, t);
+	Transition.garde(t, g);
+	Transition.targetState(t, p);
+}
+
+// paire deja marquee distinguable (dans un sens ou dans l'autre)
+private pattern distinguishedPair(p : State, q : State) {
+	Tag.distinguished(t, true);
+	Tag.firstState(t, p);
+	Tag.secondState(t, q);
+} or {
+	Tag.distinguished(t, true);
+	Tag.firstState(t, q);
+	Tag.secondState(t, p);
+}
+
+// ---------- etape 0 : removeUnreachable ----------
+// Moore ne donne l'automate MINIMAL que si tous les etats sont accessibles.
+// Henshin ne sait pas exprimer l'accessibilite (chemin de longueur quelconque) ;
+// en VQL c'est la fermeture transitive edge+.
+// (noms prefixes "min" : les patterns prives de FsmValidation.vql sont generes
+//  dans le meme paquetage, deux patterns prives du meme nom entreraient en conflit)
+
+private pattern minInitialState(a : Automaton, s : State) {
+	Automaton.states(a, s);
+	State.isInitial(s, true);
+}
+
+private pattern minEdge(s1 : State, s2 : State) {
+	State.outgoingTransitions(s1, t);
+	Transition.targetState(t, s2);
+}
+
+private pattern minReachable(a : Automaton, s : State) {
+	find minInitialState(a, i);
+	find minEdge+(i, s);
+}
+
+pattern unreachableToRemove(a : Automaton, s : State) {
+	Automaton.states(a, s);
+	State.isInitial(s, false);
+	neg find minReachable(a, s);
+}
+
+// ---------- etape 1 : initMarking ----------
+// paire d'etats (ordonnee par nom pour ne la creer qu'une fois) sans Tag
+pattern untaggedPair(a : Automaton, s1 : State, s2 : State) {
+	Automaton.states(a, s1);
+	Automaton.states(a, s2);
+	State.name(s1, n1);
+	State.name(s2, n2);
+	check(n1.compareTo(n2) < 0);
+	neg find tagFor(a, _, s1, s2);
+}
+
+// ---------- etape 2 : markEquivalentStates (cas de base) ----------
+// un etat final et un etat non final sont distinguables
+pattern distinguishableByFinality(t : Tag) {
+	Tag.distinguished(t, false);
+	Tag.firstState(t, s1);
+	Tag.secondState(t, s2);
+	State.isFinal(s1, f1);
+	State.isFinal(s2, f2);
+	f1 != f2;
+}
+
+// ---------- etape 3 : propagateMarking (point fixe) ----------
+// (s1, s2) distinguables si, pour une meme garde, leurs successeurs le sont
+pattern distinguishableBySuccessor(t : Tag) {
+	Tag.distinguished(t, false);
+	Tag.firstState(t, s1);
+	Tag.secondState(t, s2);
+	find successor(s1, g, p);
+	find successor(s2, g, q);
+	find distinguishedPair(p, q);
+}
+
+// ---------- etape 4 : mergeStates ----------
+// paire non distinguable = etats equivalents
+pattern equivalentPair(a : Automaton, t : Tag, keep : State, drop : State) {
+	find tagFor(a, t, keep, drop);
+	Tag.distinguished(t, false);
+}
+
+// on fusionne "drop" dans "keep" seulement si keep est le plus petit etat de
+// sa classe (il n'est lui-meme le "drop" d'aucune paire equivalente) :
+// keep joue le role du "representer" de la version Henshin.
+pattern mergeCandidate(a : Automaton, t : Tag, keep : State, drop : State) {
+	find equivalentPair(a, t, keep, drop);
+	neg find equivalentPair(a, _, _, keep);
+}
+
+// ---------- etape 5 : cleanup ----------
+pattern remainingTag(a : Automaton, t : Tag) {
+	Automaton.tags(a, t);
+}

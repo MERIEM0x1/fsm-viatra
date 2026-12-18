@@ -1,0 +1,17 @@
+# Compiled classes
+bin/
+target/
+*.class
+
+# VIATRA trace files (hidden, regenerated at build time)
+._trace
+.*._trace
+
+# Eclipse workspace metadata
+.metadata/
+.recommenders/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/

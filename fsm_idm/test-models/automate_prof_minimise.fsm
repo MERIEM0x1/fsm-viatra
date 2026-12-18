@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="ASCII"?>
+<fsm:Automaton xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fsm="http://www.example.org/fsm" xsi:schemaLocation="http://www.example.org/fsm ../FiniteStateMachine.ecore" name="AutomateTP3">
+  <states name="S1_S4" isInitial="true" outgoingTransitions="//@transitions.0 //@transitions.1"/>
+  <states name="S2" outgoingTransitions="//@transitions.2 //@transitions.3"/>
+  <states name="S3" isFinal="true" outgoingTransitions="//@transitions.4 //@transitions.5"/>
+  <transitions name="t1" sourceState="//@states.0" targetState="//@states.1"/>
+  <transitions name="t2" garde="true" sourceState="//@states.0" targetState="//@states.0"/>
+  <transitions name="t3" sourceState="//@states.1" targetState="//@states.2"/>
+  <transitions name="t4" garde="true" sourceState="//@states.1" targetState="//@states.0"/>
+  <transitions name="t5" sourceState="//@states.2" targetState="//@states.2"/>
+  <transitions name="t6" garde="true" sourceState="//@states.2" targetState="//@states.0"/>
+</fsm:Automaton>

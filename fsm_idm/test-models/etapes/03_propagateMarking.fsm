@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="ASCII"?>
+<fsm:Automaton xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:fsm="http://www.example.org/fsm" xsi:schemaLocation="http://www.example.org/fsm ../../FiniteStateMachine.ecore" name="AutomateTP3">
+  <states name="S1" isInitial="true" outgoingTransitions="//@transitions.0 //@transitions.1"/>
+  <states name="S2" outgoingTransitions="//@transitions.2 //@transitions.3"/>
+  <states name="S3" isFinal="true" outgoingTransitions="//@transitions.4 //@transitions.5"/>
+  <states name="S4" outgoingTransitions="//@transitions.6 //@transitions.7"/>
+  <transitions name="t1" sourceState="//@states.0" targetState="//@states.1"/>
+  <transitions name="t2" garde="true" sourceState="//@states.0" targetState="//@states.3"/>
+  <transitions name="t3" sourceState="//@states.1" targetState="//@states.2"/>
+  <transitions name="t4" garde="true" sourceState="//@states.1" targetState="//@states.3"/>
+  <transitions name="t5" sourceState="//@states.2" targetState="//@states.2"/>
+  <transitions name="t6" garde="true" sourceState="//@states.2" targetState="//@states.3"/>
+  <transitions name="t7" sourceState="//@states.3" targetState="//@states.1"/>
+  <transitions name="t8" garde="true" sourceState="//@states.3" targetState="//@states.3"/>
+  <tags distinguished="true" firstState="//@states.2" secondState="//@states.3"/>
+  <tags distinguished="true" firstState="//@states.3" secondState="//@states.2"/>
+  <tags distinguished="true" firstState="//@states.2" secondState="//@states.1"/>
+  <tags distinguished="true" firstState="//@states.1" secondState="//@states.2"/>
+  <tags distinguished="true" firstState="//@states.2" secondState="//@states.0"/>
+  <tags distinguished="true" firstState="//@states.0" secondState="//@states.2"/>
+  <tags distinguished="true" firstState="//@states.3" secondState="//@states.1"/>
+  <tags firstState="//@states.3" secondState="//@states.0"/>
+  <tags distinguished="true" firstState="//@states.1" secondState="//@states.3"/>
+  <tags distinguished="true" firstState="//@states.1" secondState="//@states.0"/>
+  <tags firstState="//@states.0" secondState="//@states.3"/>
+  <tags distinguished="true" firstState="//@states.0" secondState="//@states.1"/>
+</fsm:Automaton>

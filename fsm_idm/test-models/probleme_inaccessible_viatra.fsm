@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fsm:Automaton xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:fsm="http://www.example.org/fsm" name="ProblemeInaccessible">
+  <states name="S0_S1" isInitial="true" outgoingTransitions="//@transitions.0 //@transitions.1"/>
+  <states name="S2_S3" isFinal="true" outgoingTransitions="//@transitions.2 //@transitions.3"/>
+  <transitions name="s0_0" sourceState="//@states.0" targetState="//@states.0"/>
+  <transitions name="s0_1" garde="true" sourceState="//@states.0" targetState="//@states.1"/>
+  <transitions name="s2_0" sourceState="//@states.1" targetState="//@states.1"/>
+  <transitions name="s2_1" garde="true" sourceState="//@states.1" targetState="//@states.1"/>
+</fsm:Automaton>

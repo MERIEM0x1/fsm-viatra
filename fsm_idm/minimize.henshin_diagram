@@ -1,0 +1,1135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:henshin="http://www.eclipse.org/emf/2011/Henshin" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmi:id="_MU0bsOwDEfGdiM7wHN5dVA" type="Henshin" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_UuDfEOwlEfGUXcp82ZQvsg" type="2002" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuFUQOwlEfGUXcp82ZQvsg" type="5004"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuFUQewlEfGUXcp82ZQvsg" type="7003">
+      <children xmi:type="notation:Node" xmi:id="_UuI-oOwlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuI-pOwlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuI-pewlEfGUXcp82ZQvsg" key="type" value="UNIT_BEGIN"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuI-oewlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuI-ouwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuJlsOwlEfGUXcp82ZQvsg" x="15" y="15"/>
+      </children>
+      <children xmi:type="notation:Node" xmi:id="_UuJlsewlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuJltewlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuKMwOwlEfGUXcp82ZQvsg" key="type" value="UNIT_END"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuJlsuwlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuJls-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuKMwewlEfGUXcp82ZQvsg" x="205" y="15"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UvVRcOwlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UvVRcuwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0272"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UvVRcewlEfGUXcp82ZQvsg" x="27"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UvVRd-wlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UvV4gOwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0273"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UvVReOwlEfGUXcp82ZQvsg" y="87"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UvV4hewlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UvV4h-wlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0274"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UvV4huwlEfGUXcp82ZQvsg" x="8" y="174"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UvV4jOwlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UvWfkOwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0275"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UvV4jewlEfGUXcp82ZQvsg" x="25" y="261"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UvWflewlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UvXGoOwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_r5loopclean"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UvWfluwlEfGUXcp82ZQvsg" x="37" y="348"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuDfEewlEfGUXcp82ZQvsg"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuLa4OwlEfGUXcp82ZQvsg" type="2002" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuLa4uwlEfGUXcp82ZQvsg" type="5004"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuLa4-wlEfGUXcp82ZQvsg" type="7003">
+      <children xmi:type="notation:Node" xmi:id="_UuMB8OwlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuMB9OwlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuMB9ewlEfGUXcp82ZQvsg" key="type" value="UNIT_BEGIN"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuMB8ewlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuMB8uwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_r5loopclean"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuMB9uwlEfGUXcp82ZQvsg" x="15" y="15"/>
+      </children>
+      <children xmi:type="notation:Node" xmi:id="_UuMB9-wlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuMB--wlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuMB_OwlEfGUXcp82ZQvsg" key="type" value="UNIT_END"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuMB-OwlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuMB-ewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_r5loopclean"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuMB_ewlEfGUXcp82ZQvsg" x="205" y="15"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UxP9AOwlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UxQkEOwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:Rule" href="minimize.henshin#_r50133"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UxP9AewlEfGUXcp82ZQvsg"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_r5loopclean"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuLa4ewlEfGUXcp82ZQvsg" x="310"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuOeMOwlEfGUXcp82ZQvsg" type="2002" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuOeMuwlEfGUXcp82ZQvsg" type="5004"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuOeM-wlEfGUXcp82ZQvsg" type="7003">
+      <children xmi:type="notation:Node" xmi:id="_UuOeNOwlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuOeOOwlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuOeOewlEfGUXcp82ZQvsg" key="type" value="UNIT_BEGIN"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuOeNewlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuOeNuwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0275"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuPFQOwlEfGUXcp82ZQvsg" x="15" y="15"/>
+      </children>
+      <children xmi:type="notation:Node" xmi:id="_UuPFQewlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuPFRewlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuPFRuwlEfGUXcp82ZQvsg" key="type" value="UNIT_END"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuPFQuwlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuPFQ-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0275"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuPFR-wlEfGUXcp82ZQvsg" x="205" y="15"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UxhCwOwlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UxhCwuwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:Rule" href="minimize.henshin#_r50001"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UxhCwewlEfGUXcp82ZQvsg"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0275"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuOeMewlEfGUXcp82ZQvsg" x="620"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuPFTOwlEfGUXcp82ZQvsg" type="2002" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuPFTuwlEfGUXcp82ZQvsg" type="5004"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuPFT-wlEfGUXcp82ZQvsg" type="7003">
+      <children xmi:type="notation:Node" xmi:id="_UuPsUOwlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuPsVOwlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuPsVewlEfGUXcp82ZQvsg" key="type" value="UNIT_BEGIN"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuPsUewlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuPsUuwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0274"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuPsVuwlEfGUXcp82ZQvsg" x="15" y="15"/>
+      </children>
+      <children xmi:type="notation:Node" xmi:id="_UuPsV-wlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuPsW-wlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuPsXOwlEfGUXcp82ZQvsg" key="type" value="UNIT_END"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuPsWOwlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuPsWewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0274"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuPsXewlEfGUXcp82ZQvsg" x="205" y="15"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UxploOwlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UxplouwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:Rule" href="minimize.henshin#_fsm0073"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UxploewlEfGUXcp82ZQvsg"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0274"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuPFTewlEfGUXcp82ZQvsg" x="930"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuPsYuwlEfGUXcp82ZQvsg" type="2002" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuQTYOwlEfGUXcp82ZQvsg" type="5004"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuQTYewlEfGUXcp82ZQvsg" type="7003">
+      <children xmi:type="notation:Node" xmi:id="_UuQTYuwlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuQTZuwlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuQTZ-wlEfGUXcp82ZQvsg" key="type" value="UNIT_BEGIN"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuQTY-wlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuQTZOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0273"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuQTaOwlEfGUXcp82ZQvsg" x="15" y="15"/>
+      </children>
+      <children xmi:type="notation:Node" xmi:id="_UuQTaewlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuQTbewlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuQTbuwlEfGUXcp82ZQvsg" key="type" value="UNIT_END"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuQTauwlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuQTa-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0273"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuQTb-wlEfGUXcp82ZQvsg" x="205" y="15"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_Uxz9sOwlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_Uxz9suwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:Rule" href="minimize.henshin#_fsm0042"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uxz9sewlEfGUXcp82ZQvsg"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0273"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuPsY-wlEfGUXcp82ZQvsg" x="1240"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuQ6cewlEfGUXcp82ZQvsg" type="2002" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuQ6c-wlEfGUXcp82ZQvsg" type="5004"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuQ6dOwlEfGUXcp82ZQvsg" type="7003">
+      <children xmi:type="notation:Node" xmi:id="_UuQ6dewlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuQ6eewlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuRhgOwlEfGUXcp82ZQvsg" key="type" value="UNIT_BEGIN"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuQ6duwlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuQ6d-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0272"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuRhgewlEfGUXcp82ZQvsg" x="15" y="15"/>
+      </children>
+      <children xmi:type="notation:Node" xmi:id="_UuRhguwlEfGUXcp82ZQvsg" type="3004">
+        <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UuRhhuwlEfGUXcp82ZQvsg" source="symbol">
+          <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_UuRhh-wlEfGUXcp82ZQvsg" key="type" value="UNIT_END"/>
+        </eAnnotations>
+        <styles xmi:type="notation:DescriptionStyle" xmi:id="_UuRhg-wlEfGUXcp82ZQvsg"/>
+        <styles xmi:type="notation:FontStyle" xmi:id="_UuRhhOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+        <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0272"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_UuRhiOwlEfGUXcp82ZQvsg" x="205" y="15"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UyFDcOwlEfGUXcp82ZQvsg" type="3003" fontName="Segoe UI" italic="true" lineColor="0">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyFDcuwlEfGUXcp82ZQvsg" type="5005"/>
+        <element xmi:type="henshin:Rule" href="minimize.henshin#_fsm0002"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UyFDcewlEfGUXcp82ZQvsg"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0272"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuQ6cuwlEfGUXcp82ZQvsg" x="1550"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuSIkOwlEfGUXcp82ZQvsg" type="2001" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSIkuwlEfGUXcp82ZQvsg" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSIk-wlEfGUXcp82ZQvsg" type="7001">
+      <children xmi:type="notation:Shape" xmi:id="_UyRQsOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyR3wOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyR3wewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UySe0OwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UySe0ewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UySe0uwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0005"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UyRQsewlEfGUXcp82ZQvsg"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UyTF4OwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyTs8ewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyTs8uwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyTs8-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UyTs9OwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UyTs9ewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0006"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UyTs8OwlEfGUXcp82ZQvsg" x="132" y="206"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UyTs9uwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyTs-OwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyTs-ewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyUUAOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UyUUAewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UyUUAuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0007"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UyTs9-wlEfGUXcp82ZQvsg" x="288"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UyUUA-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyUUBewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyUUBuwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyUUB-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UyUUCOwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UyUUCewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0025"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UyUUBOwlEfGUXcp82ZQvsg" x="443"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UyUUCuwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyUUDOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyUUDewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyUUDuwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UyUUD-wlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UyUUEOwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0026"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UyUUC-wlEfGUXcp82ZQvsg" x="503" y="206"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UyUUEewlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyU7EOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyU7EewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UyU7EuwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UyU7E-wlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UyU7FOwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0014"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UyUUEuwlEfGUXcp82ZQvsg" x="823"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:Rule" href="minimize.henshin#_fsm0002"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuSIkewlEfGUXcp82ZQvsg" x="1860"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuSIlOwlEfGUXcp82ZQvsg" type="2001" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSIluwlEfGUXcp82ZQvsg" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSIl-wlEfGUXcp82ZQvsg" type="7001">
+      <children xmi:type="notation:Shape" xmi:id="_UzYD8OwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYD8uwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYD8-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYD9OwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UzYD9ewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UzYD9uwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0045"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UzYD8ewlEfGUXcp82ZQvsg"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UzYD9-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYD-ewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYD-uwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYD--wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UzYD_OwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UzYD_ewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0046"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UzYD-OwlEfGUXcp82ZQvsg" x="136"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UzYD_uwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYEAOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrAOwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrAewlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UzYrAuwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UzYrA-wlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0047"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UzYD_-wlEfGUXcp82ZQvsg" x="257"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UzYrBOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrBuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrB-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrCOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UzYrCewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UzYrCuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0063"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UzYrBewlEfGUXcp82ZQvsg" x="170" y="218"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_UzYrC-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrDewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrDuwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_UzYrD-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_UzYrEOwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_UzYrEewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0052"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UzYrDOwlEfGUXcp82ZQvsg" x="390" y="192"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:Rule" href="minimize.henshin#_fsm0042"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuSIlewlEfGUXcp82ZQvsg" x="2831"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuSImOwlEfGUXcp82ZQvsg" type="2001" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSvoOwlEfGUXcp82ZQvsg" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSvoewlEfGUXcp82ZQvsg" type="7001">
+      <children xmi:type="notation:Shape" xmi:id="_Uz_vAOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_Uz_vAuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_Uz_vA-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_Uz_vBOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_Uz_vBewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_Uz_vBuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0077"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uz_vAewlEfGUXcp82ZQvsg"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U0AWEOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWEuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWE-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWFOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U0AWFewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U0AWFuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0078"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U0AWEewlEfGUXcp82ZQvsg" x="121"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U0AWF-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWGewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWGuwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWG-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U0AWHOwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U0AWHewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0079"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U0AWGOwlEfGUXcp82ZQvsg" x="149" y="260"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U0AWHuwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWIOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWIewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0AWIuwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U0AWI-wlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U0AWJOwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0080"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U0AWH-wlEfGUXcp82ZQvsg" x="461" y="238"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U0A9IOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9IuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9I-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9JOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U0A9JewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U0A9JuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0081"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U0A9IewlEfGUXcp82ZQvsg" x="76" y="143"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U0A9J-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9KewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9KuwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9K-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U0A9LOwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U0A9LewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0082"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U0A9KOwlEfGUXcp82ZQvsg" x="247" y="6"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U0A9LuwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9MOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9MewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0A9MuwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U0A9M-wlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U0A9NOwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0083"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U0A9L-wlEfGUXcp82ZQvsg" x="402"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U0BkMOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0BkMuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0BkM-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U0BkNOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U0BkNewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U0BkNuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_fsm0084"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U0BkMewlEfGUXcp82ZQvsg" x="648" y="-4"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:Rule" href="minimize.henshin#_fsm0073"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuSImewlEfGUXcp82ZQvsg" x="3550"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuSvouwlEfGUXcp82ZQvsg" type="2001" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSvpOwlEfGUXcp82ZQvsg" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSvpewlEfGUXcp82ZQvsg" type="7001">
+      <children xmi:type="notation:Shape" xmi:id="_U06VAOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U06VAuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U06VA-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U06VBOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U06VBewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U06VBuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50004"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U06VAewlEfGUXcp82ZQvsg" x="16" y="169"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U06VB-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068EOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068EewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068EuwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U068E-wlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U068FOwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50005"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U06VCOwlEfGUXcp82ZQvsg" x="292" y="6"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U068FewlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068F-wlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068GOwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068GewlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U068GuwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U068G-wlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50006"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U068FuwlEfGUXcp82ZQvsg" x="119" y="348"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U068HOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068HuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068H-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068IOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U068IewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U068IuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50007"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U068HewlEfGUXcp82ZQvsg" x="516"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U068I-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068JewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068JuwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U068J-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U068KOwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U068KewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50030"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U068JOwlEfGUXcp82ZQvsg" x="786" y="-14"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U07jIOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U07jIuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U07jI-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U07jJOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U07jJewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U07jJuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50031"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U07jIewlEfGUXcp82ZQvsg" x="893" y="70"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U07jJ-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U07jKewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U07jKuwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U07jK-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U07jLOwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U07jLewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50069"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U07jKOwlEfGUXcp82ZQvsg" x="549" y="357"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U08KMOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U08KMuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U08KM-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U08KNOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U08KNewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U08KNuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50105"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U08KMewlEfGUXcp82ZQvsg" x="839" y="269"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:Rule" href="minimize.henshin#_r50001"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuSvo-wlEfGUXcp82ZQvsg" x="4730"/>
+  </children>
+  <children xmi:type="notation:Shape" xmi:id="_UuSvpuwlEfGUXcp82ZQvsg" type="2001" fontName="Segoe UI" italic="true" lineColor="0">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSvqOwlEfGUXcp82ZQvsg" type="5001"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UuSvqewlEfGUXcp82ZQvsg" type="7001">
+      <children xmi:type="notation:Shape" xmi:id="_U107AOwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U107AuwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U107A-wlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U107BOwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U107BewlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U107BuwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50134"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U107AewlEfGUXcp82ZQvsg" x="3" y="88"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U107B-wlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U107CewlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U107CuwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U107C-wlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U107DOwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U107DewlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50135"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U107COwlEfGUXcp82ZQvsg" x="136"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U107DuwlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U11iEOwlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U11iEewlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U11iEuwlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U11iE-wlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U11iFOwlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50143"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U107D-wlEfGUXcp82ZQvsg" x="375" y="129" height="42"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_U11iFewlEfGUXcp82ZQvsg" type="3001" fontName="Segoe UI">
+        <children xmi:type="notation:DecorationNode" xmi:id="_U11iF-wlEfGUXcp82ZQvsg" type="5002"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U11iGOwlEfGUXcp82ZQvsg" type="5003"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_U11iGewlEfGUXcp82ZQvsg" type="7002">
+          <styles xmi:type="notation:SortingStyle" xmi:id="_U11iGuwlEfGUXcp82ZQvsg"/>
+          <styles xmi:type="notation:FilteringStyle" xmi:id="_U11iG-wlEfGUXcp82ZQvsg"/>
+        </children>
+        <element xmi:type="henshin:Node" href="minimize.henshin#_r50156"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_U11iFuwlEfGUXcp82ZQvsg" x="425"/>
+      </children>
+    </children>
+    <element xmi:type="henshin:Rule" href="minimize.henshin#_r50133"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UuSvp-wlEfGUXcp82ZQvsg" x="6377"/>
+  </children>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_MU0bsewDEfGdiM7wHN5dVA"/>
+  <element xmi:type="henshin:Module" href="minimize.henshin#_fsm0001"/>
+  <edges xmi:type="notation:Edge" xmi:id="_UvVRc-wlEfGUXcp82ZQvsg" type="4002" source="_UuI-oOwlEfGUXcp82ZQvsg" target="_UvVRcOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UvVRdOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UvVRdewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UvVRduwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UvV4gewlEfGUXcp82ZQvsg" type="4002" source="_UvVRcOwlEfGUXcp82ZQvsg" target="_UvVRd-wlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UvV4guwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UvV4g-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UvV4hOwlEfGUXcp82ZQvsg" points="[0, 0, 0, -60]$[0, 60, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxFk8uwlEfGUXcp82ZQvsg" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxGMAOwlEfGUXcp82ZQvsg" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UvV4iOwlEfGUXcp82ZQvsg" type="4002" source="_UvVRd-wlEfGUXcp82ZQvsg" target="_UvV4hewlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UvV4iewlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UvV4iuwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UvV4i-wlEfGUXcp82ZQvsg" points="[0, 0, 0, -60]$[0, 60, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxFk8OwlEfGUXcp82ZQvsg" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxFk8ewlEfGUXcp82ZQvsg" id="(0.4965034965034965,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UvWfkewlEfGUXcp82ZQvsg" type="4002" source="_UvV4hewlEfGUXcp82ZQvsg" target="_UvV4jOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UvWfkuwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UvWfk-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UvWflOwlEfGUXcp82ZQvsg" points="[0, 0, 0, -60]$[0, 60, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxGMAewlEfGUXcp82ZQvsg" id="(0.4965034965034965,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxGMAuwlEfGUXcp82ZQvsg" id="(0.5,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UvXGoewlEfGUXcp82ZQvsg" type="4002" source="_UvWflewlEfGUXcp82ZQvsg" target="_UuJlsewlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UvXGouwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UvXGo-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UvXGpOwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UvXGpewlEfGUXcp82ZQvsg" type="4002" source="_UvV4jOwlEfGUXcp82ZQvsg" target="_UvWflewlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UvXGpuwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UvXGp-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:SequentialUnit" href="minimize.henshin#_fsm0271"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UvXGqOwlEfGUXcp82ZQvsg" points="[0, 0, 0, -60]$[0, 60, 0, 0]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxGMA-wlEfGUXcp82ZQvsg" id="(0.5,1.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UxGMBOwlEfGUXcp82ZQvsg" id="(0.49411764705882355,0.0)"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UxQkEewlEfGUXcp82ZQvsg" type="4002" source="_UuMB8OwlEfGUXcp82ZQvsg" target="_UxP9AOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxQkEuwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxQkE-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_r5loopclean"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxQkFOwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UxQkFewlEfGUXcp82ZQvsg" type="4002" source="_UxP9AOwlEfGUXcp82ZQvsg" target="_UuMB9-wlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxQkFuwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxQkF-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_r5loopclean"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxQkGOwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UxQkGewlEfGUXcp82ZQvsg" type="4002" source="_UxP9AOwlEfGUXcp82ZQvsg" target="_UxP9AOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxQkGuwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxQkG-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_r5loopclean"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxQkHOwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UxhCw-wlEfGUXcp82ZQvsg" type="4002" source="_UuOeNOwlEfGUXcp82ZQvsg" target="_UxhCwOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxhCxOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxhCxewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0275"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxhCxuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UxhCx-wlEfGUXcp82ZQvsg" type="4002" source="_UxhCwOwlEfGUXcp82ZQvsg" target="_UuPFQewlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxhCyOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxhCyewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0275"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxhCyuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UxhCy-wlEfGUXcp82ZQvsg" type="4002" source="_UxhCwOwlEfGUXcp82ZQvsg" target="_UxhCwOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxhCzOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxhCzewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0275"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxhCzuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Uxplo-wlEfGUXcp82ZQvsg" type="4002" source="_UuPsUOwlEfGUXcp82ZQvsg" target="_UxploOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxplpOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxplpewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0274"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxplpuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Uxplp-wlEfGUXcp82ZQvsg" type="4002" source="_UxploOwlEfGUXcp82ZQvsg" target="_UuPsV-wlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxplqOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxplqewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0274"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxplquwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Uxplq-wlEfGUXcp82ZQvsg" type="4002" source="_UxploOwlEfGUXcp82ZQvsg" target="_UxploOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UxplrOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UxplrewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0274"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UxplruwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Uxz9s-wlEfGUXcp82ZQvsg" type="4002" source="_UuQTYuwlEfGUXcp82ZQvsg" target="_Uxz9sOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_Uxz9tOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uxz9tewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0273"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uxz9tuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Uxz9t-wlEfGUXcp82ZQvsg" type="4002" source="_Uxz9sOwlEfGUXcp82ZQvsg" target="_UuQTaewlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_Uxz9uOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uxz9uewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0273"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uxz9uuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_Uxz9u-wlEfGUXcp82ZQvsg" type="4002" source="_Uxz9sOwlEfGUXcp82ZQvsg" target="_Uxz9sOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_Uxz9vOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uxz9vewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0273"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uxz9vuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UyFDc-wlEfGUXcp82ZQvsg" type="4002" source="_UuQ6dewlEfGUXcp82ZQvsg" target="_UyFDcOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UyFDdOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UyFDdewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0272"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UyFDduwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UyFDd-wlEfGUXcp82ZQvsg" type="4002" source="_UyFDcOwlEfGUXcp82ZQvsg" target="_UuRhguwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UyFDeOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UyFDeewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0272"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UyFDeuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Edge" xmi:id="_UyFDe-wlEfGUXcp82ZQvsg" type="4002" source="_UyFDcOwlEfGUXcp82ZQvsg" target="_UyFDcOwlEfGUXcp82ZQvsg">
+    <styles xmi:type="notation:RoutingStyle" xmi:id="_UyFDfOwlEfGUXcp82ZQvsg" routing="Rectilinear"/>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UyFDfewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:LoopUnit" href="minimize.henshin#_fsm0272"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UyFDfuwlEfGUXcp82ZQvsg" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzQIIOwlEfGUXcp82ZQvsg" type="4001" source="_UyRQsOwlEfGUXcp82ZQvsg" target="_UyTF4OwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzQII-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzQIJOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzQIJewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzQIJuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzQIIewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0008"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzQIIuwlEfGUXcp82ZQvsg" points="[28, 21, 10, 8]$[-15, -11, -33, -24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzQvMOwlEfGUXcp82ZQvsg" type="4001" source="_UyRQsOwlEfGUXcp82ZQvsg" target="_UyTs9uwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzRWQOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzRWQewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzRWQuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzRWQ-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzQvMewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0009"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzQvMuwlEfGUXcp82ZQvsg" points="[26, 21, -3, -2]$[-2, -1, -31, -24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzR9UOwlEfGUXcp82ZQvsg" type="4001" source="_UyRQsOwlEfGUXcp82ZQvsg" target="_UyUUA-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzR9U-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzR9VOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzR9VewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzR9VuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzR9UewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0029"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzR9UuwlEfGUXcp82ZQvsg" points="[35, 21, -22, -12]$[15, 9, -42, -24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzR9V-wlEfGUXcp82ZQvsg" type="4001" source="_UyUUA-wlEfGUXcp82ZQvsg" target="_UyTF4OwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzSkYuwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzSkY-wlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzSkZOwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzSkZewlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzSkYOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0030"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzSkYewlEfGUXcp82ZQvsg" points="[-48, -24, -9, -4]$[7, 4, 46, 24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzSkZuwlEfGUXcp82ZQvsg" type="4001" source="_UyUUA-wlEfGUXcp82ZQvsg" target="_UyTs9uwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzTLcOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzTLcewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzTLcuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzTLc-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzSkZ-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0031"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzSkaOwlEfGUXcp82ZQvsg" points="[-65, -24, -37, -14]$[20, 7, 48, 17]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzTLdOwlEfGUXcp82ZQvsg" type="4001" source="_UyRQsOwlEfGUXcp82ZQvsg" target="_UyUUCuwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzTLd-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzTLeOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzTLeewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzTLeuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzTLdewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0032"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzTLduwlEfGUXcp82ZQvsg" points="[32, 21, -35, -22]$[29, 19, -38, -24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzTygOwlEfGUXcp82ZQvsg" type="4001" source="_UyUUCuwlEfGUXcp82ZQvsg" target="_UyTs9uwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzTyg-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzTyhOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzTyhewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzTyhuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzTygewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0033"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzTyguwlEfGUXcp82ZQvsg" points="[-46, -24, -8, -4]$[8, 5, 46, 25]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzUZkOwlEfGUXcp82ZQvsg" type="4001" source="_UyUUCuwlEfGUXcp82ZQvsg" target="_UyTF4OwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzUZk-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzUZlOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzUZlewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzUZluwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzUZkewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0034"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzUZkuwlEfGUXcp82ZQvsg" points="[-41, -24, 8, 6]$[-9, -5, 40, 25]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzVAoOwlEfGUXcp82ZQvsg" type="4001" source="_UyUUEewlEfGUXcp82ZQvsg" target="_UyTF4OwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzVAo-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzVApOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzVApewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzVApuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzVAoewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0017"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzVAouwlEfGUXcp82ZQvsg" points="[-19, -21, 13, 16]$[-11, -12, 21, 25]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_UzVAp-wlEfGUXcp82ZQvsg" type="4001" source="_UyUUEewlEfGUXcp82ZQvsg" target="_UyTs9uwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzVAquwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzVAq-wlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_UzVArOwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_UzVArewlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_UzVAqOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0018"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UzVAqewlEfGUXcp82ZQvsg" points="[-17, -21, 4, 6]$[-2, -2, 19, 25]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Uz3zMOwlEfGUXcp82ZQvsg" type="4001" source="_UzYD8OwlEfGUXcp82ZQvsg" target="_UzYD9-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz4aQuwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz4aQ-wlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz4aROwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz4aRewlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uz4aQOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0048"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uz4aQewlEfGUXcp82ZQvsg" points="[2, 21, 0, 11]$[0, -11, -2, -21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Uz5BUOwlEfGUXcp82ZQvsg" type="4001" source="_UzYD8OwlEfGUXcp82ZQvsg" target="_UzYD_uwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz5BU-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz5BVOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz5BVewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz5BVuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uz5BUewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0049"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uz5BUuwlEfGUXcp82ZQvsg" points="[13, 21, 1, 1]$[-1, -1, -13, -21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Uz5oYOwlEfGUXcp82ZQvsg" type="4001" source="_UzYD8OwlEfGUXcp82ZQvsg" target="_UzYrBOwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz6PcOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz6PcewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz6PcuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz6Pc-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uz5oYewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0066"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uz5oYuwlEfGUXcp82ZQvsg" points="[36, 21, -22, -12]$[15, 9, -43, -24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Uz62gOwlEfGUXcp82ZQvsg" type="4001" source="_UzYrBOwlEfGUXcp82ZQvsg" target="_UzYD9-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz62g-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz62hOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz62hewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz62huwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uz62gewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0067"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uz62guwlEfGUXcp82ZQvsg" points="[-58, -24, -2, -1]$[-25, -11, 31, 12]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Uz62h-wlEfGUXcp82ZQvsg" type="4001" source="_UzYrBOwlEfGUXcp82ZQvsg" target="_UzYD_uwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz7dkOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz7dkewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz7dkuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz7dk-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uz62iOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0068"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uz62iewlEfGUXcp82ZQvsg" points="[-66, -20, -20, -7]$[-15, -5, 31, 8]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Uz7dlOwlEfGUXcp82ZQvsg" type="4001" source="_UzYrC-wlEfGUXcp82ZQvsg" target="_UzYD9-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz8EoOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz8EoewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz8EouwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz8Eo-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uz7dlewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0055"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uz7dluwlEfGUXcp82ZQvsg" points="[-27, -21, 11, 9]$[-11, -9, 27, 21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_Uz8EpOwlEfGUXcp82ZQvsg" type="4001" source="_UzYrC-wlEfGUXcp82ZQvsg" target="_UzYD_uwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz8Ep-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz8EqOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_Uz8EqewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_Uz8rsOwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_Uz8EpewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0056"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uz8EpuwlEfGUXcp82ZQvsg" points="[-29, -21, -1, -1]$[1, 1, 29, 21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U0yZMOwlEfGUXcp82ZQvsg" type="4001" source="_U0A9IOwlEfGUXcp82ZQvsg" target="_Uz_vAOwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U0zAQOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U0zAQewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U0zAQuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U0zAQ-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U0yZMewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0085"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U0yZMuwlEfGUXcp82ZQvsg" points="[-27, -24, 20, 19]$[-25, -22, 22, 21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U0znUOwlEfGUXcp82ZQvsg" type="4001" source="_U0A9IOwlEfGUXcp82ZQvsg" target="_U0AWF-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U0znU-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U0znVOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U0znVewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U0znVuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U0znUewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0086"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U0znUuwlEfGUXcp82ZQvsg" points="[-28, -24, -1, -1]$[-3, -2, 24, 21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U00OYOwlEfGUXcp82ZQvsg" type="4001" source="_U0A9J-wlEfGUXcp82ZQvsg" target="_U0AWEOwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U00OY-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U00OZOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U00OZewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U00OZuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U00OYewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0087"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U00OYuwlEfGUXcp82ZQvsg" points="[-27, -24, 20, 19]$[-25, -22, 22, 21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U001cOwlEfGUXcp82ZQvsg" type="4001" source="_U0A9J-wlEfGUXcp82ZQvsg" target="_U0AWHuwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U001c-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U001dOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U001dewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U001duwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U001cewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0088"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U001cuwlEfGUXcp82ZQvsg" points="[-28, -24, -1, -1]$[-3, -2, 24, 21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U01cgOwlEfGUXcp82ZQvsg" type="4001" source="_U0A9LuwlEfGUXcp82ZQvsg" target="_Uz_vAOwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U01cg-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U01chOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U01chewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U01chuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U01cgewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0089"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U01cguwlEfGUXcp82ZQvsg" points="[-44, -24, 69, 39]$[-82, -46, 31, 17]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U02DkOwlEfGUXcp82ZQvsg" type="4001" source="_U0A9LuwlEfGUXcp82ZQvsg" target="_U0AWEOwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U02Dk-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U02DlOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U02DlewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U02DluwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U02DkewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0090"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U02DkuwlEfGUXcp82ZQvsg" points="[-47, -24, 56, 29]$[-72, -38, 31, 15]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U02qoOwlEfGUXcp82ZQvsg" type="4001" source="_U0BkMOwlEfGUXcp82ZQvsg" target="_U0AWF-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U02qo-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U03RsOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U03RsewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U03RsuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U02qoewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0091"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U02qouwlEfGUXcp82ZQvsg" points="[-39, -24, 46, 29]$[-54, -34, 31, 19]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U03Rs-wlEfGUXcp82ZQvsg" type="4001" source="_U0BkMOwlEfGUXcp82ZQvsg" target="_U0AWHuwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U034wOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U034wewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U034wuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U034w-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U03RtOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_fsm0092"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U03RtewlEfGUXcp82ZQvsg" points="[-42, -24, 33, 19]$[-44, -26, 31, 17]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1p74OwlEfGUXcp82ZQvsg" type="4001" source="_U06VAOwlEfGUXcp82ZQvsg" target="_U06VB-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1p74-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1p75OwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1qi8OwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1qi8ewlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1p74ewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50008"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1p74uwlEfGUXcp82ZQvsg" points="[38, 15, -14, -6]$[-27, -11, -79, -32]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1qi8uwlEfGUXcp82ZQvsg" type="4001" source="_U06VAOwlEfGUXcp82ZQvsg" target="_U068FewlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1rKAOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1rKAewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1rKAuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1rKA-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1qi8-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50009"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1qi9OwlEfGUXcp82ZQvsg" points="[21, 21, -10, -10]$[-1, -1, -32, -32]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1rKBOwlEfGUXcp82ZQvsg" type="4001" source="_U06VAOwlEfGUXcp82ZQvsg" target="_U068HOwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1rxEOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1rxEewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1rxEuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1rxE-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1rKBewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50010"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1rKBuwlEfGUXcp82ZQvsg" points="[36, 21, -22, -12]$[15, 9, -43, -24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1sYIOwlEfGUXcp82ZQvsg" type="4001" source="_U068HOwlEfGUXcp82ZQvsg" target="_U06VB-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1sYI-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1sYJOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1s_MOwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1s_MewlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1sYIewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50011"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1sYIuwlEfGUXcp82ZQvsg" points="[-6, -24, 0, -12]$[0, 21, 6, 33]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1s_MuwlEfGUXcp82ZQvsg" type="4001" source="_U068HOwlEfGUXcp82ZQvsg" target="_U068FewlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1tmQOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1tmQewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1tmQuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1tmQ-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1s_M-wlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50012"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1s_NOwlEfGUXcp82ZQvsg" points="[-66, -2, -39, 0]$[23, 0, 50, 2]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1tmROwlEfGUXcp82ZQvsg" type="4001" source="_U07jIOwlEfGUXcp82ZQvsg" target="_U068I-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1uNUOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1uNUewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1uNUuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1uNU-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1tmRewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50037"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1tmRuwlEfGUXcp82ZQvsg" points="[-23, -23, -13, -13]$[14, 14, 24, 24]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1u0YOwlEfGUXcp82ZQvsg" type="4001" source="_U07jIOwlEfGUXcp82ZQvsg" target="_U068FewlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1u0Y-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1u0ZOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1u0ZewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1u0ZuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1u0YewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50038"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1u0YuwlEfGUXcp82ZQvsg" points="[-83, 20, 725, -267]$[-539, 126, 269, -161]$[-758, 258, 50, -29]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1u0Z-wlEfGUXcp82ZQvsg" type="4001" source="_U07jJ-wlEfGUXcp82ZQvsg" target="_U06VB-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1vbcOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1vbcewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1vbcuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1vbc-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1u0aOwlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50075"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1u0aewlEfGUXcp82ZQvsg" points="[-42, -23, 31, 18]$[-16, -8, 57, 33]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1wCgOwlEfGUXcp82ZQvsg" type="4001" source="_U07jJ-wlEfGUXcp82ZQvsg" target="_U068FewlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1wCg-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1wChOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1wChewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1wChuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1wCgewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50076"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1wCguwlEfGUXcp82ZQvsg" points="[-71, -23, 23, 8]$[-44, -15, 50, 16]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1wpkOwlEfGUXcp82ZQvsg" type="4001" source="_U06VAOwlEfGUXcp82ZQvsg" target="_U08KMOwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1wpk-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1wplOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1wplewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1wpluwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1wpkewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50111"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1wpkuwlEfGUXcp82ZQvsg" points="[30, 21, -75, -51]$[71, 49, -34, -23]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1xQoOwlEfGUXcp82ZQvsg" type="4001" source="_U08KMOwlEfGUXcp82ZQvsg" target="_U068FewlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1xQo-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1xQpOwlEfGUXcp82ZQvsg" x="-2" y="36"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1xQpewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1xQpuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1xQoewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50112"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1xQouwlEfGUXcp82ZQvsg" points="[-42, -23, 32, 18]$[-24, -14, 50, 27]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1x3sOwlEfGUXcp82ZQvsg" type="4001" source="_U07jIOwlEfGUXcp82ZQvsg" target="_U06VB-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1x3s-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1x3tOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1x3tewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1x3tuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1x3sewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50050"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1x3suwlEfGUXcp82ZQvsg" points="[-33, -23, 10, 8]$[2, 2, 45, 33]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U1yewOwlEfGUXcp82ZQvsg" type="4001" source="_U07jJ-wlEfGUXcp82ZQvsg" target="_U06VB-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1yew-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1yexOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U1yexewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U1yexuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U1yewewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50087"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U1yewuwlEfGUXcp82ZQvsg" points="[-17, -23, 263, 319]$[-125, -176, 155, 166]$[-241, -198, 39, 144]$[-271, -309, 9, 33]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U2K5QOwlEfGUXcp82ZQvsg" type="4001" source="_U107AOwlEfGUXcp82ZQvsg" target="_U107B-wlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U2LgUOwlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U2LgUewlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U2LgUuwlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U2LgU-wlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U2K5QewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50136"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U2K5QuwlEfGUXcp82ZQvsg" points="[-4, 21, 0, 11]$[0, -11, 4, -21]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U2MHYOwlEfGUXcp82ZQvsg" type="4001" source="_U107AOwlEfGUXcp82ZQvsg" target="_U107DuwlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U2MHY-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U2MHZOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U2MHZewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U2MHZuwlEfGUXcp82ZQvsg" y="60"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U2MHYewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50145"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U2MHYuwlEfGUXcp82ZQvsg" points="[38, 20, -4, -2]$[-2, -1, -44, -23]"/>
+  </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_U2MucOwlEfGUXcp82ZQvsg" type="4001" source="_U107AOwlEfGUXcp82ZQvsg" target="_U11iFewlEfGUXcp82ZQvsg">
+    <children xmi:type="notation:DecorationNode" xmi:id="_U2Muc-wlEfGUXcp82ZQvsg" type="6001">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U2MudOwlEfGUXcp82ZQvsg" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_U2MudewlEfGUXcp82ZQvsg" type="6002">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_U2MuduwlEfGUXcp82ZQvsg" x="-9" y="77"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_U2MucewlEfGUXcp82ZQvsg" fontName="Segoe UI"/>
+    <element xmi:type="henshin:Edge" href="minimize.henshin#_r50158"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_U2MucuwlEfGUXcp82ZQvsg" points="[38, 18, -35, -18]$[18, 9, -55, -27]"/>
+  </edges>
+</notation:Diagram>

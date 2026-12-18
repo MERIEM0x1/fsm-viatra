@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fsm:Automaton xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:fsm="http://www.example.org/fsm" name="Exemple6Etats">
+  <states name="A_B" isInitial="true" outgoingTransitions="//@transitions.0 //@transitions.1"/>
+  <states name="C_D_E" isFinal="true" outgoingTransitions="//@transitions.2 //@transitions.3"/>
+  <states name="F" outgoingTransitions="//@transitions.4 //@transitions.5"/>
+  <transitions name="a0" sourceState="//@states.0" targetState="//@states.0"/>
+  <transitions name="a1" garde="true" sourceState="//@states.0" targetState="//@states.1"/>
+  <transitions name="c0" sourceState="//@states.1" targetState="//@states.1"/>
+  <transitions name="c1" garde="true" sourceState="//@states.1" targetState="//@states.2"/>
+  <transitions name="f0" sourceState="//@states.2" targetState="//@states.2"/>
+  <transitions name="f1" garde="true" sourceState="//@states.2" targetState="//@states.2"/>
+</fsm:Automaton>

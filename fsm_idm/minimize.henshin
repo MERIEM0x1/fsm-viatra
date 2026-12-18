@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<henshin:Module xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:henshin="http://www.eclipse.org/emf/2011/Henshin" xmi:id="_fsm0001" name="minimize" description="Minimisation d'automates finis deterministes (algorithme de Moore / table de marquage)">
+  <imports href="FiniteStateMachine.ecore#/"/>
+  <units xsi:type="henshin:SequentialUnit" xmi:id="_fsm0271" name="Minimize" description="Unite racine : minimisation complete d'un automate deterministe complet (seconde option de l'enonce : enchainement de Loop Units)." subUnits="_fsm0272 _fsm0273 _fsm0274 _fsm0275 _r5loopclean" strict="false"/>
+  <units xsi:type="henshin:LoopUnit" xmi:id="_r5loopclean" name="loop_cleanup" subUnit="_r50133"/>
+  <units xsi:type="henshin:LoopUnit" xmi:id="_fsm0275" name="loop_mergeStates" subUnit="_r50001"/>
+  <units xsi:type="henshin:LoopUnit" xmi:id="_fsm0274" name="loop_propagateMarking" subUnit="_fsm0073"/>
+  <units xsi:type="henshin:LoopUnit" xmi:id="_fsm0273" name="loop_markEquivalentStates" subUnit="_fsm0042"/>
+  <units xsi:type="henshin:LoopUnit" xmi:id="_fsm0272" name="loop_initMarking" subUnit="_fsm0002"/>
+  <units xsi:type="henshin:Rule" xmi:id="_fsm0002" name="initMarking" description="Marque comme distinguables (distinguished=true) chaque couple (final, non final), dans les deux sens. NAC : le couple n'est pas deja marque.">
+    <lhs xmi:id="_fsm0003" name="Lhs">
+      <nodes xmi:id="_fsm0005" name="A" outgoing="_fsm0008 _fsm0009">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+      <nodes xmi:id="_fsm0006" name="f" incoming="_fsm0008">
+        <type href="FiniteStateMachine.ecore#//State"/>
+        <attributes xmi:id="_fsm0010" value="true">
+          <type href="FiniteStateMachine.ecore#//State/isFinal"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0007" name="n" incoming="_fsm0009">
+        <type href="FiniteStateMachine.ecore#//State"/>
+        <attributes xmi:id="_fsm0011" value="false">
+          <type href="FiniteStateMachine.ecore#//State/isFinal"/>
+        </attributes>
+      </nodes>
+      <edges xmi:id="_fsm0008" source="_fsm0005" target="_fsm0006">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_fsm0009" source="_fsm0005" target="_fsm0007">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <formula xsi:type="henshin:Not" xmi:id="_fsm0021">
+        <child xsi:type="henshin:NestedCondition" xmi:id="_fsm0012">
+          <conclusion xmi:id="_fsm0013" name="Nac">
+            <nodes xmi:id="_fsm0014" name="T0" outgoing="_fsm0017 _fsm0018">
+              <type href="FiniteStateMachine.ecore#//Tag"/>
+            </nodes>
+            <nodes xmi:id="_fsm0015" name="f" incoming="_fsm0017">
+              <type href="FiniteStateMachine.ecore#//State"/>
+            </nodes>
+            <nodes xmi:id="_fsm0016" name="n" incoming="_fsm0018">
+              <type href="FiniteStateMachine.ecore#//State"/>
+            </nodes>
+            <edges xmi:id="_fsm0017" source="_fsm0014" target="_fsm0015">
+              <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+            </edges>
+            <edges xmi:id="_fsm0018" source="_fsm0014" target="_fsm0016">
+              <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+            </edges>
+          </conclusion>
+          <mappings xmi:id="_fsm0019" origin="_fsm0006" image="_fsm0015"/>
+          <mappings xmi:id="_fsm0020" origin="_fsm0007" image="_fsm0016"/>
+        </child>
+      </formula>
+    </lhs>
+    <rhs xmi:id="_fsm0004" name="Rhs">
+      <nodes xmi:id="_fsm0022" name="A" outgoing="_fsm0027 _fsm0028 _fsm0029 _fsm0032">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+      <nodes xmi:id="_fsm0023" name="f" incoming="_fsm0027 _fsm0030 _fsm0034">
+        <type href="FiniteStateMachine.ecore#//State"/>
+        <attributes xmi:id="_fsm0035" value="true">
+          <type href="FiniteStateMachine.ecore#//State/isFinal"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0024" name="n" incoming="_fsm0028 _fsm0031 _fsm0033">
+        <type href="FiniteStateMachine.ecore#//State"/>
+        <attributes xmi:id="_fsm0036" value="false">
+          <type href="FiniteStateMachine.ecore#//State/isFinal"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0025" name="T1" incoming="_fsm0029" outgoing="_fsm0030 _fsm0031">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_fsm0037" value="true">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0026" name="T2" incoming="_fsm0032" outgoing="_fsm0033 _fsm0034">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_fsm0038" value="true">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <edges xmi:id="_fsm0027" source="_fsm0022" target="_fsm0023">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_fsm0028" source="_fsm0022" target="_fsm0024">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_fsm0029" source="_fsm0022" target="_fsm0025">
+        <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+      </edges>
+      <edges xmi:id="_fsm0030" source="_fsm0025" target="_fsm0023">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_fsm0031" source="_fsm0025" target="_fsm0024">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+      <edges xmi:id="_fsm0032" source="_fsm0022" target="_fsm0026">
+        <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+      </edges>
+      <edges xmi:id="_fsm0033" source="_fsm0026" target="_fsm0024">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_fsm0034" source="_fsm0026" target="_fsm0023">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+    </rhs>
+    <mappings xmi:id="_fsm0039" origin="_fsm0005" image="_fsm0022"/>
+    <mappings xmi:id="_fsm0040" origin="_fsm0006" image="_fsm0023"/>
+    <mappings xmi:id="_fsm0041" origin="_fsm0007" image="_fsm0024"/>
+  </units>
+  <units xsi:type="henshin:Rule" xmi:id="_fsm0042" name="markEquivalentStates" description="Cree un Tag non distingue (distinguished=false) pour chaque couple ordonne (p,q), p&lt;>q, qui n'a pas encore de Tag : hypothese initiale 'p et q sont equivalents'.">
+    <lhs xmi:id="_fsm0043" name="Lhs">
+      <nodes xmi:id="_fsm0045" name="A" outgoing="_fsm0048 _fsm0049">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+      <nodes xmi:id="_fsm0046" name="p" incoming="_fsm0048">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0047" name="q" incoming="_fsm0049">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <edges xmi:id="_fsm0048" source="_fsm0045" target="_fsm0046">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_fsm0049" source="_fsm0045" target="_fsm0047">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <formula xsi:type="henshin:Not" xmi:id="_fsm0059">
+        <child xsi:type="henshin:NestedCondition" xmi:id="_fsm0050">
+          <conclusion xmi:id="_fsm0051" name="Nac">
+            <nodes xmi:id="_fsm0052" name="T0" outgoing="_fsm0055 _fsm0056">
+              <type href="FiniteStateMachine.ecore#//Tag"/>
+            </nodes>
+            <nodes xmi:id="_fsm0053" name="p" incoming="_fsm0055">
+              <type href="FiniteStateMachine.ecore#//State"/>
+            </nodes>
+            <nodes xmi:id="_fsm0054" name="q" incoming="_fsm0056">
+              <type href="FiniteStateMachine.ecore#//State"/>
+            </nodes>
+            <edges xmi:id="_fsm0055" source="_fsm0052" target="_fsm0053">
+              <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+            </edges>
+            <edges xmi:id="_fsm0056" source="_fsm0052" target="_fsm0054">
+              <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+            </edges>
+          </conclusion>
+          <mappings xmi:id="_fsm0057" origin="_fsm0046" image="_fsm0053"/>
+          <mappings xmi:id="_fsm0058" origin="_fsm0047" image="_fsm0054"/>
+        </child>
+      </formula>
+    </lhs>
+    <rhs xmi:id="_fsm0044" name="Rhs">
+      <nodes xmi:id="_fsm0060" name="A" outgoing="_fsm0064 _fsm0065 _fsm0066">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+      <nodes xmi:id="_fsm0061" name="p" incoming="_fsm0064 _fsm0067">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0062" name="q" incoming="_fsm0065 _fsm0068">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0063" name="T" incoming="_fsm0066" outgoing="_fsm0067 _fsm0068">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_fsm0069" value="false">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <edges xmi:id="_fsm0064" source="_fsm0060" target="_fsm0061">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_fsm0065" source="_fsm0060" target="_fsm0062">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_fsm0066" source="_fsm0060" target="_fsm0063">
+        <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+      </edges>
+      <edges xmi:id="_fsm0067" source="_fsm0063" target="_fsm0061">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_fsm0068" source="_fsm0063" target="_fsm0062">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+    </rhs>
+    <mappings xmi:id="_fsm0070" origin="_fsm0045" image="_fsm0060"/>
+    <mappings xmi:id="_fsm0071" origin="_fsm0046" image="_fsm0061"/>
+    <mappings xmi:id="_fsm0072" origin="_fsm0047" image="_fsm0062"/>
+  </units>
+  <units xsi:type="henshin:Rule" xmi:id="_fsm0073" name="propagateMarking" description="Propagation (point fixe) : si p --a--> pn et q --a--> qn avec (pn,qn) distingue, alors (p,q) devient distingue. Matching non injectif (pn peut etre egal a p ou q)." injectiveMatching="false">
+    <parameters xmi:id="_fsm0074" name="a" kind="VAR">
+      <type xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EBoolean"/>
+    </parameters>
+    <lhs xmi:id="_fsm0075" name="Lhs">
+      <nodes xmi:id="_fsm0077" name="p" incoming="_fsm0085 _fsm0089">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0078" name="q" incoming="_fsm0087 _fsm0090">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0079" name="pn" incoming="_fsm0086 _fsm0091">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0080" name="qn" incoming="_fsm0088 _fsm0092">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0081" name="tp" outgoing="_fsm0085 _fsm0086">
+        <type href="FiniteStateMachine.ecore#//Transition"/>
+        <attributes xmi:id="_fsm0093" value="a">
+          <type href="FiniteStateMachine.ecore#//Transition/garde"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0082" name="tq" outgoing="_fsm0087 _fsm0088">
+        <type href="FiniteStateMachine.ecore#//Transition"/>
+        <attributes xmi:id="_fsm0094" value="a">
+          <type href="FiniteStateMachine.ecore#//Transition/garde"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0083" name="T1" outgoing="_fsm0089 _fsm0090">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_fsm0095" value="false">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0084" name="T2" outgoing="_fsm0091 _fsm0092">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_fsm0096" value="true">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <edges xmi:id="_fsm0085" source="_fsm0081" target="_fsm0077">
+        <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+      </edges>
+      <edges xmi:id="_fsm0086" source="_fsm0081" target="_fsm0079">
+        <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+      </edges>
+      <edges xmi:id="_fsm0087" source="_fsm0082" target="_fsm0078">
+        <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+      </edges>
+      <edges xmi:id="_fsm0088" source="_fsm0082" target="_fsm0080">
+        <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+      </edges>
+      <edges xmi:id="_fsm0089" source="_fsm0083" target="_fsm0077">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_fsm0090" source="_fsm0083" target="_fsm0078">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+      <edges xmi:id="_fsm0091" source="_fsm0084" target="_fsm0079">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_fsm0092" source="_fsm0084" target="_fsm0080">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+    </lhs>
+    <rhs xmi:id="_fsm0076" name="Rhs">
+      <nodes xmi:id="_fsm0097" name="p" incoming="_fsm0105 _fsm0109">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0098" name="q" incoming="_fsm0107 _fsm0110">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0099" name="pn" incoming="_fsm0106 _fsm0111">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0100" name="qn" incoming="_fsm0108 _fsm0112">
+        <type href="FiniteStateMachine.ecore#//State"/>
+      </nodes>
+      <nodes xmi:id="_fsm0101" name="tp" outgoing="_fsm0105 _fsm0106">
+        <type href="FiniteStateMachine.ecore#//Transition"/>
+        <attributes xmi:id="_fsm0113" value="a">
+          <type href="FiniteStateMachine.ecore#//Transition/garde"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0102" name="tq" outgoing="_fsm0107 _fsm0108">
+        <type href="FiniteStateMachine.ecore#//Transition"/>
+        <attributes xmi:id="_fsm0114" value="a">
+          <type href="FiniteStateMachine.ecore#//Transition/garde"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0103" name="T1" outgoing="_fsm0109 _fsm0110">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_fsm0115" value="true">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_fsm0104" name="T2" outgoing="_fsm0111 _fsm0112">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_fsm0116" value="true">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <edges xmi:id="_fsm0105" source="_fsm0101" target="_fsm0097">
+        <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+      </edges>
+      <edges xmi:id="_fsm0106" source="_fsm0101" target="_fsm0099">
+        <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+      </edges>
+      <edges xmi:id="_fsm0107" source="_fsm0102" target="_fsm0098">
+        <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+      </edges>
+      <edges xmi:id="_fsm0108" source="_fsm0102" target="_fsm0100">
+        <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+      </edges>
+      <edges xmi:id="_fsm0109" source="_fsm0103" target="_fsm0097">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_fsm0110" source="_fsm0103" target="_fsm0098">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+      <edges xmi:id="_fsm0111" source="_fsm0104" target="_fsm0099">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_fsm0112" source="_fsm0104" target="_fsm0100">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+    </rhs>
+    <mappings xmi:id="_fsm0117" origin="_fsm0077" image="_fsm0097"/>
+    <mappings xmi:id="_fsm0118" origin="_fsm0078" image="_fsm0098"/>
+    <mappings xmi:id="_fsm0119" origin="_fsm0079" image="_fsm0099"/>
+    <mappings xmi:id="_fsm0120" origin="_fsm0080" image="_fsm0100"/>
+    <mappings xmi:id="_fsm0121" origin="_fsm0081" image="_fsm0101"/>
+    <mappings xmi:id="_fsm0122" origin="_fsm0082" image="_fsm0102"/>
+    <mappings xmi:id="_fsm0123" origin="_fsm0083" image="_fsm0103"/>
+    <mappings xmi:id="_fsm0124" origin="_fsm0084" image="_fsm0104"/>
+  </units>
+  <units xsi:type="henshin:Rule" xmi:id="_r50001" name="mergeStates" description="Fusion de deux etats equivalents p et q (Tag non distingue) : p est le representant (representer = true) et recoit le nom p_q ; q (jamais l'etat initial) est supprime. Multi-regles (appliquees a toutes les occurrences en une seule fois) : redirection vers p des transitions entrantes de q, suppression des transitions sortantes de q." checkDangling="false">
+    <parameters xmi:id="_r50002" name="pn" kind="VAR">
+      <type xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    </parameters>
+    <parameters xmi:id="_r50003" name="qn" kind="VAR">
+      <type xsi:type="ecore:EDataType" href="http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    </parameters>
+    <lhs xmi:id="_r50013" name="Lhs">
+      <nodes xmi:id="_r50004" name="A" outgoing="_r50008 _r50009 _r50010">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+      <nodes xmi:id="_r50005" name="p" incoming="_r50008 _r50011">
+        <type href="FiniteStateMachine.ecore#//State"/>
+        <attributes xmi:id="_r50014" value="pn">
+          <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_r50006" name="q" incoming="_r50009 _r50012">
+        <type href="FiniteStateMachine.ecore#//State"/>
+        <attributes xmi:id="_r50015" value="qn">
+          <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+        </attributes>
+        <attributes xmi:id="_r50016" value="false">
+          <type href="FiniteStateMachine.ecore#//State/isInitial"/>
+        </attributes>
+      </nodes>
+      <nodes xmi:id="_r50007" name="T" incoming="_r50010" outgoing="_r50011 _r50012">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+        <attributes xmi:id="_r50017" value="false">
+          <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+        </attributes>
+      </nodes>
+      <edges xmi:id="_r50008" source="_r50004" target="_r50005">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_r50009" source="_r50004" target="_r50006">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+      <edges xmi:id="_r50010" source="_r50004" target="_r50007">
+        <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+      </edges>
+      <edges xmi:id="_r50011" source="_r50007" target="_r50005">
+        <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+      </edges>
+      <edges xmi:id="_r50012" source="_r50007" target="_r50006">
+        <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+      </edges>
+    </lhs>
+    <rhs xmi:id="_r50021" name="Rhs">
+      <nodes xmi:id="_r50018" name="A" outgoing="_r50020">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+      <nodes xmi:id="_r50019" name="p" incoming="_r50020">
+        <type href="FiniteStateMachine.ecore#//State"/>
+        <attributes xmi:id="_r50022" value="pn + '_' + qn">
+          <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+        </attributes>
+        <attributes xmi:id="_r50023" value="true">
+          <type href="FiniteStateMachine.ecore#//State/representer"/>
+        </attributes>
+      </nodes>
+      <edges xmi:id="_r50020" source="_r50018" target="_r50019">
+        <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+      </edges>
+    </rhs>
+    <mappings xmi:id="_r50024" origin="_r50004" image="_r50018"/>
+    <mappings xmi:id="_r50025" origin="_r50005" image="_r50019"/>
+    <multiRules xmi:id="_r50058" name="redirectIncoming" description="Toute transition s --> q venant d'un autre etat s est redirigee vers p." checkDangling="false">
+      <lhs xmi:id="_r50039" name="Lhs">
+        <nodes xmi:id="_r50026" name="A" outgoing="_r50032 _r50033 _r50034">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50027" name="p" incoming="_r50032 _r50035">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50040" value="pn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50028" name="q" incoming="_r50033 _r50036 _r50038">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50041" value="qn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+          <attributes xmi:id="_r50042" value="false">
+            <type href="FiniteStateMachine.ecore#//State/isInitial"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50029" name="T" incoming="_r50034" outgoing="_r50035 _r50036">
+          <type href="FiniteStateMachine.ecore#//Tag"/>
+          <attributes xmi:id="_r50043" value="false">
+            <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50030" name="s" incoming="_r50037">
+          <type href="FiniteStateMachine.ecore#//State"/>
+        </nodes>
+        <nodes xmi:id="_r50031" name="t" outgoing="_r50037 _r50038">
+          <type href="FiniteStateMachine.ecore#//Transition"/>
+        </nodes>
+        <edges xmi:id="_r50032" source="_r50026" target="_r50027">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50033" source="_r50026" target="_r50028">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50034" source="_r50026" target="_r50029">
+          <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+        </edges>
+        <edges xmi:id="_r50035" source="_r50029" target="_r50027">
+          <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+        </edges>
+        <edges xmi:id="_r50036" source="_r50029" target="_r50028">
+          <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+        </edges>
+        <edges xmi:id="_r50037" source="_r50031" target="_r50030">
+          <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+        </edges>
+        <edges xmi:id="_r50038" source="_r50031" target="_r50028">
+          <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+        </edges>
+      </lhs>
+      <rhs xmi:id="_r50051" name="Rhs">
+        <nodes xmi:id="_r50044" name="A" outgoing="_r50048">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50045" name="p" incoming="_r50048 _r50050">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50052" value="pn + '_' + qn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+          <attributes xmi:id="_r50053" value="true">
+            <type href="FiniteStateMachine.ecore#//State/representer"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50046" name="s" incoming="_r50049">
+          <type href="FiniteStateMachine.ecore#//State"/>
+        </nodes>
+        <nodes xmi:id="_r50047" name="t" outgoing="_r50049 _r50050">
+          <type href="FiniteStateMachine.ecore#//Transition"/>
+        </nodes>
+        <edges xmi:id="_r50048" source="_r50044" target="_r50045">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50049" source="_r50047" target="_r50046">
+          <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+        </edges>
+        <edges xmi:id="_r50050" source="_r50047" target="_r50045">
+          <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+        </edges>
+      </rhs>
+      <mappings xmi:id="_r50054" origin="_r50026" image="_r50044"/>
+      <mappings xmi:id="_r50055" origin="_r50027" image="_r50045"/>
+      <mappings xmi:id="_r50056" origin="_r50030" image="_r50046"/>
+      <mappings xmi:id="_r50057" origin="_r50031" image="_r50047"/>
+      <multiMappings xmi:id="_r50059" origin="_r50004" image="_r50026"/>
+      <multiMappings xmi:id="_r50060" origin="_r50005" image="_r50027"/>
+      <multiMappings xmi:id="_r50061" origin="_r50006" image="_r50028"/>
+      <multiMappings xmi:id="_r50062" origin="_r50007" image="_r50029"/>
+      <multiMappings xmi:id="_r50063" origin="_r50018" image="_r50044"/>
+      <multiMappings xmi:id="_r50064" origin="_r50019" image="_r50045"/>
+    </multiRules>
+    <multiRules xmi:id="_r50094" name="redirectFromRepresenter" description="Toute transition p --> q est redirigee vers p (boucle sur p)." checkDangling="false">
+      <lhs xmi:id="_r50077" name="Lhs">
+        <nodes xmi:id="_r50065" name="A" outgoing="_r50070 _r50071 _r50072">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50066" name="p" incoming="_r50070 _r50073 _r50075">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50078" value="pn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50067" name="q" incoming="_r50071 _r50074 _r50076">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50079" value="qn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+          <attributes xmi:id="_r50080" value="false">
+            <type href="FiniteStateMachine.ecore#//State/isInitial"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50068" name="T" incoming="_r50072" outgoing="_r50073 _r50074">
+          <type href="FiniteStateMachine.ecore#//Tag"/>
+          <attributes xmi:id="_r50081" value="false">
+            <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50069" name="t" outgoing="_r50075 _r50076">
+          <type href="FiniteStateMachine.ecore#//Transition"/>
+        </nodes>
+        <edges xmi:id="_r50070" source="_r50065" target="_r50066">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50071" source="_r50065" target="_r50067">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50072" source="_r50065" target="_r50068">
+          <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+        </edges>
+        <edges xmi:id="_r50073" source="_r50068" target="_r50066">
+          <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+        </edges>
+        <edges xmi:id="_r50074" source="_r50068" target="_r50067">
+          <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+        </edges>
+        <edges xmi:id="_r50075" source="_r50069" target="_r50066">
+          <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+        </edges>
+        <edges xmi:id="_r50076" source="_r50069" target="_r50067">
+          <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+        </edges>
+      </lhs>
+      <rhs xmi:id="_r50088" name="Rhs">
+        <nodes xmi:id="_r50082" name="A" outgoing="_r50085">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50083" name="p" incoming="_r50085 _r50086 _r50087">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50089" value="pn + '_' + qn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+          <attributes xmi:id="_r50090" value="true">
+            <type href="FiniteStateMachine.ecore#//State/representer"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50084" name="t" outgoing="_r50086 _r50087">
+          <type href="FiniteStateMachine.ecore#//Transition"/>
+        </nodes>
+        <edges xmi:id="_r50085" source="_r50082" target="_r50083">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50086" source="_r50084" target="_r50083">
+          <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+        </edges>
+        <edges xmi:id="_r50087" source="_r50084" target="_r50083">
+          <type href="FiniteStateMachine.ecore#//Transition/targetState"/>
+        </edges>
+      </rhs>
+      <mappings xmi:id="_r50091" origin="_r50065" image="_r50082"/>
+      <mappings xmi:id="_r50092" origin="_r50066" image="_r50083"/>
+      <mappings xmi:id="_r50093" origin="_r50069" image="_r50084"/>
+      <multiMappings xmi:id="_r50095" origin="_r50004" image="_r50065"/>
+      <multiMappings xmi:id="_r50096" origin="_r50005" image="_r50066"/>
+      <multiMappings xmi:id="_r50097" origin="_r50006" image="_r50067"/>
+      <multiMappings xmi:id="_r50098" origin="_r50007" image="_r50068"/>
+      <multiMappings xmi:id="_r50099" origin="_r50018" image="_r50082"/>
+      <multiMappings xmi:id="_r50100" origin="_r50019" image="_r50083"/>
+    </multiRules>
+    <multiRules xmi:id="_r50126" name="deleteOutgoing" description="Les transitions sortantes de q sont supprimees (p a deja les memes, a equivalence pres)." checkDangling="false">
+      <lhs xmi:id="_r50113" name="Lhs">
+        <nodes xmi:id="_r50101" name="A" outgoing="_r50106 _r50107 _r50108 _r50111">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50102" name="p" incoming="_r50106 _r50109">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50114" value="pn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50103" name="q" incoming="_r50107 _r50110 _r50112">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50115" value="qn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+          <attributes xmi:id="_r50116" value="false">
+            <type href="FiniteStateMachine.ecore#//State/isInitial"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50104" name="T" incoming="_r50108" outgoing="_r50109 _r50110">
+          <type href="FiniteStateMachine.ecore#//Tag"/>
+          <attributes xmi:id="_r50117" value="false">
+            <type href="FiniteStateMachine.ecore#//Tag/distinguished"/>
+          </attributes>
+        </nodes>
+        <nodes xmi:id="_r50105" name="t" incoming="_r50111" outgoing="_r50112">
+          <type href="FiniteStateMachine.ecore#//Transition"/>
+        </nodes>
+        <edges xmi:id="_r50106" source="_r50101" target="_r50102">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50107" source="_r50101" target="_r50103">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+        <edges xmi:id="_r50108" source="_r50101" target="_r50104">
+          <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+        </edges>
+        <edges xmi:id="_r50109" source="_r50104" target="_r50102">
+          <type href="FiniteStateMachine.ecore#//Tag/firstState"/>
+        </edges>
+        <edges xmi:id="_r50110" source="_r50104" target="_r50103">
+          <type href="FiniteStateMachine.ecore#//Tag/secondState"/>
+        </edges>
+        <edges xmi:id="_r50111" source="_r50101" target="_r50105">
+          <type href="FiniteStateMachine.ecore#//Automaton/transitions"/>
+        </edges>
+        <edges xmi:id="_r50112" source="_r50105" target="_r50103">
+          <type href="FiniteStateMachine.ecore#//Transition/sourceState"/>
+        </edges>
+      </lhs>
+      <rhs xmi:id="_r50121" name="Rhs">
+        <nodes xmi:id="_r50118" name="A" outgoing="_r50120">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50119" name="p" incoming="_r50120">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50122" value="pn + '_' + qn">
+            <type href="FiniteStateMachine.ecore#//NamedElement/name"/>
+          </attributes>
+          <attributes xmi:id="_r50123" value="true">
+            <type href="FiniteStateMachine.ecore#//State/representer"/>
+          </attributes>
+        </nodes>
+        <edges xmi:id="_r50120" source="_r50118" target="_r50119">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+      </rhs>
+      <mappings xmi:id="_r50124" origin="_r50101" image="_r50118"/>
+      <mappings xmi:id="_r50125" origin="_r50102" image="_r50119"/>
+      <multiMappings xmi:id="_r50127" origin="_r50004" image="_r50101"/>
+      <multiMappings xmi:id="_r50128" origin="_r50005" image="_r50102"/>
+      <multiMappings xmi:id="_r50129" origin="_r50006" image="_r50103"/>
+      <multiMappings xmi:id="_r50130" origin="_r50007" image="_r50104"/>
+      <multiMappings xmi:id="_r50131" origin="_r50018" image="_r50118"/>
+      <multiMappings xmi:id="_r50132" origin="_r50019" image="_r50119"/>
+    </multiRules>
+  </units>
+  <units xsi:type="henshin:Rule" xmi:id="_r50133" name="cleanup" description="Nettoyage du modele : supprime tous les Tags (marques auxiliaires) et remet representer a false. Le noyau exige au moins un Tag, ce qui arrete la boucle quand le modele est propre." checkDangling="false">
+    <lhs xmi:id="_r50137" name="Lhs">
+      <nodes xmi:id="_r50134" name="A" outgoing="_r50136">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+      <nodes xmi:id="_r50135" name="T" incoming="_r50136">
+        <type href="FiniteStateMachine.ecore#//Tag"/>
+      </nodes>
+      <edges xmi:id="_r50136" source="_r50134" target="_r50135">
+        <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+      </edges>
+    </lhs>
+    <rhs xmi:id="_r50139" name="Rhs">
+      <nodes xmi:id="_r50138" name="A">
+        <type href="FiniteStateMachine.ecore#//Automaton"/>
+      </nodes>
+    </rhs>
+    <mappings xmi:id="_r50140" origin="_r50134" image="_r50138"/>
+    <multiRules xmi:id="_r50150" name="deleteTags" description="Supprime tous les autres Tags." checkDangling="false">
+      <lhs xmi:id="_r50146" name="Lhs">
+        <nodes xmi:id="_r50141" name="A" outgoing="_r50144 _r50145">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50142" name="T" incoming="_r50144">
+          <type href="FiniteStateMachine.ecore#//Tag"/>
+        </nodes>
+        <nodes xmi:id="_r50143" name="T2" incoming="_r50145">
+          <type href="FiniteStateMachine.ecore#//Tag"/>
+        </nodes>
+        <edges xmi:id="_r50144" source="_r50141" target="_r50142">
+          <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+        </edges>
+        <edges xmi:id="_r50145" source="_r50141" target="_r50143">
+          <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+        </edges>
+      </lhs>
+      <rhs xmi:id="_r50148" name="Rhs">
+        <nodes xmi:id="_r50147" name="A">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+      </rhs>
+      <mappings xmi:id="_r50149" origin="_r50141" image="_r50147"/>
+      <multiMappings xmi:id="_r50151" origin="_r50134" image="_r50141"/>
+      <multiMappings xmi:id="_r50152" origin="_r50135" image="_r50142"/>
+      <multiMappings xmi:id="_r50153" origin="_r50138" image="_r50147"/>
+    </multiRules>
+    <multiRules xmi:id="_r50168" name="resetRepresenter" description="Remet representer a false sur tous les representants." checkDangling="false">
+      <lhs xmi:id="_r50159" name="Lhs">
+        <nodes xmi:id="_r50154" name="A" outgoing="_r50157 _r50158">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50155" name="T" incoming="_r50157">
+          <type href="FiniteStateMachine.ecore#//Tag"/>
+        </nodes>
+        <nodes xmi:id="_r50156" name="s" incoming="_r50158">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50160" value="true">
+            <type href="FiniteStateMachine.ecore#//State/representer"/>
+          </attributes>
+        </nodes>
+        <edges xmi:id="_r50157" source="_r50154" target="_r50155">
+          <type href="FiniteStateMachine.ecore#//Automaton/tags"/>
+        </edges>
+        <edges xmi:id="_r50158" source="_r50154" target="_r50156">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+      </lhs>
+      <rhs xmi:id="_r50164" name="Rhs">
+        <nodes xmi:id="_r50161" name="A" outgoing="_r50163">
+          <type href="FiniteStateMachine.ecore#//Automaton"/>
+        </nodes>
+        <nodes xmi:id="_r50162" name="s" incoming="_r50163">
+          <type href="FiniteStateMachine.ecore#//State"/>
+          <attributes xmi:id="_r50165" value="false">
+            <type href="FiniteStateMachine.ecore#//State/representer"/>
+          </attributes>
+        </nodes>
+        <edges xmi:id="_r50163" source="_r50161" target="_r50162">
+          <type href="FiniteStateMachine.ecore#//Automaton/states"/>
+        </edges>
+      </rhs>
+      <mappings xmi:id="_r50166" origin="_r50154" image="_r50161"/>
+      <mappings xmi:id="_r50167" origin="_r50156" image="_r50162"/>
+      <multiMappings xmi:id="_r50169" origin="_r50134" image="_r50154"/>
+      <multiMappings xmi:id="_r50170" origin="_r50135" image="_r50155"/>
+      <multiMappings xmi:id="_r50171" origin="_r50138" image="_r50161"/>
+    </multiRules>
+  </units>
+</henshin:Module>
